@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/35PluralComplex` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppPluralComplex`](https://github.com/YuZhangWang/CppPluralComplex) |
-| 配套博客 | [Plural Complex](https://yuzhang.wang/project-cpp-plural-complex/) |
+| 配套博客 | [Plural Complex](https://yuzhang.wang/225-cpp-plural-complex/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ public:
 
 ## 相关文章
 
-- 博客文章：[Plural Complex](https://yuzhang.wang/project-cpp-plural-complex/)
+- 博客文章：[Plural Complex](https://yuzhang.wang/225-cpp-plural-complex/)
 - GitHub 仓库：[CppPluralComplex](https://github.com/YuZhangWang/CppPluralComplex)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
